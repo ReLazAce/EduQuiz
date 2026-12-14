@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block title %}Pembahasan — EduQuiz{% endblock %}
+{% block content %}<section class="narrow wide"><span class="eyebrow">LEARN FROM EVERY ANSWER</span><h1>Pembahasan <em>jawaban.</em></h1><p class="muted">Pelajari jawaban yang benar dan pahami alasannya.</p>
+{% for d in details %}<article class="panel explanation"><div class="ex-head"><span>SOAL {{ '%02d' % loop.index }}</span><b class="{{ 'correct' if d.benar else 'incorrect' }}">{{ '✓ Benar' if d.benar else '× Perlu dipelajari' }}</b></div><h3>{{ d.pertanyaan }}</h3><p class="answer-line">Jawaban kamu: <b>{{ d.jawaban_pengguna }}</b></p><p class="answer-line">Jawaban benar: <b>{{ d.jawaban_benar }}</b></p><div class="explain-box"><b>Kenapa?</b><p>{{ d.pembahasan }}</p></div></article>{% endfor %}
+<a class="btn primary" href="{{ url_for('ulangi') }}">Mulai kuis baru →</a></section>{% endblock %}

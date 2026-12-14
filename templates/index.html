@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% block title %}EduQuiz — Beranda{% endblock %}
+{% block content %}
+<section class="hero">
+ <div class="hero-copy"><span class="eyebrow">LEARN · PLAY · GROW</span><h1>Belajar lebih seru,<br><em>satu kuis</em> setiap saat.</h1>
+ <p>Uji pengetahuanmu melalui kuis interaktif, pilih topik favorit, dan lihat perkembangan nilaimu.</p>
+ <form method="post" class="name-form"><label for="nama">Mulai dengan nama kamu</label><div class="input-row"><input id="nama" name="nama" maxlength="60" placeholder="Masukkan nama..." required><button class="btn primary">Mulai kuis <span>→</span></button></div></form>
+ <a class="subtle-link" href="{{ url_for('riwayat') }}">Lihat riwayat nilai →</a></div>
+ <div class="hero-art"><div class="art-circle"></div><div class="quiz-card floating"><span class="tiny-label">YOUR DAILY QUIZ</span><div class="art-icon">✦</div><h3>Siap menguji<br>pengetahuanmu?</h3><div class="mini-line"></div><div class="mini-line short"></div><div class="art-bottom"><span>✧ EduQuiz</span><b>01 / 05</b></div></div><div class="bubble bubble-one">✓</div><div class="bubble bubble-two">?</div></div>
+</section>
+<section class="features"><div><span>01</span><b>Pilih topik</b><small>Beragam kategori pengetahuan</small></div><div><span>02</span><b>Asah kemampuan</b><small>Easy, medium, hingga hard</small></div><div><span>03</span><b>Lihat hasil</b><small>Nilai dan pembahasan otomatis</small></div></section>
+{% endblock %}
