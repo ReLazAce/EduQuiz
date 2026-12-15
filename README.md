@@ -1,10 +1,6 @@
 # 🎓 EduQuiz
-### _Belajar Lebih Seru, Uji Pengetahuanmu!_
-
-<p align="center">
-  **An Interactive Educational Quiz Website**
   
-  Dibuat menggunakan Python, Flask, SQLite, HTML, CSS, dan JavaScript.
+  Dibuat menggunakan Python, Flask, SQLite, HTML, dan JavaScript.
 </p>
 
 ---
@@ -14,10 +10,6 @@
 **EduQuiz** merupakan website kuis edukasi interaktif yang dirancang untuk membantu pengguna menguji dan meningkatkan pengetahuan melalui berbagai kategori pertanyaan.
 
 Dengan tampilan yang sederhana, modern, dan mudah digunakan, EduQuiz menghadirkan pengalaman belajar yang lebih menarik melalui kuis interaktif.
-
-> _Learn something new. Challenge yourself. Be better every day!_
-
----
 
 ## ✨ Key Features
 
@@ -42,7 +34,6 @@ Teknologi yang digunakan dalam pengembangan EduQuiz:
 - **Flask** — Framework untuk backend website.
 - **SQLite** — Database untuk menyimpan data kuis dan riwayat nilai.
 - **HTML** — Struktur halaman website.
-- **CSS** — Desain dan tampilan antarmuka.
 - **JavaScript** — Interaksi pada halaman website.
 
 ---
@@ -57,53 +48,6 @@ EduQuiz menerapkan konsep Object-Oriented Programming (OOP) sebagai bagian utama
 | Inheritance | Kelas `PilihanGanda` dan `BenarSalah` mewarisi kelas `Soal`. |
 | Polymorphism | Kedua subclass memiliki implementasi metode `tampilkan_soal()` yang berbeda. |
 
-### Class Overview
-
-```text
-              Soal
-                |
-        ┌───────┴────────┐
-        |                |
-  PilihanGanda       BenarSalah
-```
-
-Konsep tersebut digunakan agar kode lebih terstruktur, mudah dikembangkan, dan dapat digunakan kembali.
-
----
-
-## 📁 Project Structure
-
-```text
-EduQuiz/
-│
-├── app.py
-├── database.py
-├── requirements.txt
-│
-├── models/
-│   ├── soal.py
-│   ├── pilihan_ganda.py
-│   ├── benar_salah.py
-│   ├── kuis.py
-│   ├── pengguna.py
-│   └── hasil_kuis.py
-│
-├── templates/
-│   ├── index.html
-│   ├── kuis.html
-│   ├── hasil.html
-│   └── riwayat.html
-│
-├── static/
-│   ├── css/
-│   │   └── style.css
-│   └── js/
-│       └── script.js
-│
-└── README.md
-```
-
----
 
 ## 🚀 Installation Guide
 
@@ -166,20 +110,6 @@ http://127.0.0.1:5000
 
 ---
 
-## 🖼️ Application Preview
-
-Tambahkan screenshot website pada bagian ini agar dokumentasi lebih menarik.
-
-| Halaman Utama | Halaman Kuis |
-|---|---|
-| Tambahkan screenshot halaman utama | Tambahkan screenshot halaman kuis |
-
-| Halaman Hasil | Riwayat Nilai |
-|---|---|
-| Tambahkan screenshot hasil kuis | Tambahkan screenshot riwayat nilai |
-
----
-
 ## 🎯 Project Objectives
 
 EduQuiz dikembangkan untuk:
@@ -205,15 +135,3 @@ EduQuiz dikembangkan untuk:
 | Diagram Tool | Draw.io |
 
 ---
-
-## 💙 Final Words
-
-Terima kasih telah menggunakan **EduQuiz**!
-
-Semoga aplikasi ini dapat memberikan pengalaman belajar yang lebih menyenangkan dan membantu meningkatkan pengetahuan melalui kuis interaktif.
-
-<p align="center">
-  **EDUQUIZ — LEARN • PLAY • IMPROVE**
-  
-  _Made with 💙 for Education_
-</p>
