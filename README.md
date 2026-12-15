@@ -4,6 +4,13 @@
 </p>
 
 ---
+## 👥 Project Team
+
+| No. | Nama Anggota | NIM |
+|:---:|---|---|
+| 01 | Nama Anggota 1 | NIM Anggota 1 |
+| 02 | Nama Anggota 2 | NIM Anggota 2 |
+| 03 | Nama Anggota 3 | NIM Anggota 3 |
 
 ## 💙 About EduQuiz
 
