@@ -8,9 +8,9 @@
 
 | No. | Nama Anggota | NIM |
 |:---:|---|---|
-| 01 | Nama Anggota 1 | NIM Anggota 1 |
-| 02 | Nama Anggota 2 | NIM Anggota 2 |
-| 03 | Nama Anggota 3 | NIM Anggota 3 |
+| 01 | Khairin Naswa Dewiki | 25091397041 |
+| 02 | Muhammad Alfaras Aditya Rizky | 25091397065 |
+| 03 | Vanhan Rheda Wardana | 25091397071 |
 
 ## 💙 About EduQuiz
 
