@@ -54,7 +54,7 @@ EduQuiz menerapkan konsep Object-Oriented Programming (OOP) sebagai bagian utama
 | Encapsulation | Melindungi atribut melalui pengaturan akses dan getter/setter. |
 | Inheritance | Kelas `PilihanGanda` dan `BenarSalah` mewarisi kelas `Soal`. |
 | Polymorphism | Kedua subclass memiliki implementasi metode `tampilkan_soal()` yang berbeda. |
-| Abstraction | Kelas Soal dijadikan abstract class menggunakan ABC dan @abstractmethod, sehingga kelas turunannya wajib mengimplementasikan metode tampilkan_soal(). |
+| Abstraction | Kelas `Soal` dijadikan abstract class menggunakan `ABC` dan `@abstractmethod`, sehingga kelas turunannya wajib mengimplementasikan metode `tampilkan_soal()`. |
 
 ## 🚀 Installation Guide
 
