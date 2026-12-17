@@ -1,9 +1,13 @@
-class Soal:
-    """Kelas induk untuk seluruh tipe soal EduQuiz.
+
+from abc import ABC, abstractmethod
+
+class Soal(ABC):
+    """Kelas abstrak untuk seluruh tipe soal EduQuiz.
 
     Encapsulation: atribut disimpan sebagai atribut privat (__...).
-    Data diakses melalui getter/setter agar validasi terpusat.
+    Abstraction: kelas Soal menjadi kelas abstrak.
     """
+
     def __init__(self, pertanyaan, opsi, jawaban_benar, pembahasan, jenis):
         self.__pertanyaan = pertanyaan
         self.__opsi = opsi
@@ -34,6 +38,7 @@ class Soal:
     def periksa_jawaban(self, jawaban):
         return str(jawaban).strip().casefold() == self.__jawaban_benar.strip().casefold()
 
+    @abstractmethod
     def tampilkan_soal(self):
-        """Metode dasar; di-override oleh kelas turunan (polymorphism)."""
-        raise NotImplementedError("Kelas turunan harus mengimplementasikan tampilkan_soal().")
+        """Wajib diimplementasikan oleh kelas turunan."""
+        pass
